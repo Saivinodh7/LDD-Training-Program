@@ -1,0 +1,44 @@
+# Yocto
+build/
+tmp/
+sstate-cache/
+downloads/
+cache/
+
+# Kernel/module generated files
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+*.symvers
+*.cmd
+
+# Boot artifacts
+*.dtb
+*.dtbo
+zImage
+Image
+uImage
+*.itb
+*.imx
+
+# Root filesystem archives
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.cpio
+*.cpio.gz
+
+# Editors / OS
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
