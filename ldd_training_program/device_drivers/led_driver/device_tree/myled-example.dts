@@ -1,0 +1,12 @@
+/*
+ * Training example only.
+ *
+ * Replace <&gpioX GPIO_Y GPIO_ACTIVE_HIGH> with the actual GPIO controller
+ * and line from the board schematic.
+ */
+
+myled {
+	compatible = "vinodh,my-gpio-led";
+	gpios = <&gpio5 1 0>;
+	status = "okay";
+};
